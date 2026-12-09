@@ -33,7 +33,7 @@ Print the characters and its huffmancode
 ## Program:
 ``` Python
 # Get the input String
-string ="MIDHUN S"
+string ="PRIYAN V"
 
 # Create tree nodes
 class NodeTree(object):
