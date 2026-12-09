@@ -1,6 +1,6 @@
 # Huffman-Coding
-# NAME : MIDHUN S
-# REG NO : 212224230158
+# NAME : PRIYAN V
+# REG NO : 212224230211
 ## Aim
 To implement Huffman coding to compress the data using Python.
 
