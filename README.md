@@ -83,10 +83,11 @@ for (char, frequency) in freq:
 ```
 
 ## Output:
+<img width="302" height="180" alt="Screenshot 2026-12-09 at 9 42 42 AM" src="https://github.com/user-attachments/assets/b9b28256-5a26-4c15-a3b6-268c637dd8b0" />
 
 ### Print the characters and its huffmancode
 
-<img width="270" height="207" alt="image" src="https://github.com/user-attachments/assets/c6224acd-0d94-49f2-a83d-e1db87a6e8fe" />
+
 
 
 
